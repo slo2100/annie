@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Annie's Study Guides</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #0d0d11;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+.page {
+  background: #0d0d11;
+  border-radius: 18px;
+  overflow: hidden;
+  width: 100%;
+  max-width: 560px;
+}
+.hero {
+  padding: 3rem 2.5rem 2.25rem;
+  border-bottom: 1px solid #1e1e2a;
+  position: relative;
+  overflow: hidden;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  width: 380px; height: 380px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(130,80,255,0.14) 0%, transparent 65%);
+  top: -120px; right: -80px;
+  pointer-events: none;
+}
+.eyebrow {
+  font-size: 10px; letter-spacing: 3px; text-transform: uppercase;
+  color: #8b5cf6; margin-bottom: 12px; font-weight: 700;
+}
+.hero-title {
+  font-size: 44px; font-weight: 800; color: #f4f0ff;
+  line-height: 1.05; margin-bottom: 10px; letter-spacing: -1.5px;
+}
+.hero-title .accent { color: #a78bfa; }
+.hero-sub { font-size: 14px; color: #6b6778; line-height: 1.6; }
+.grid {
+  padding: 1.75rem 1.75rem 2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.card {
+  border-radius: 14px; padding: 1.25rem;
+  border: 1px solid #232330;
+  position: relative; overflow: hidden;
+  text-decoration: none;
+  display: block;
+  transition: transform .15s, border-color .15s;
+}
+.card:hover { transform: translateY(-2px); }
+.card-sat { background: #130f24; }
+.card-sat:hover { border-color: #4a3880; }
+.card-bio { background: #0b1a14; }
+.card-bio:hover { border-color: #1a5c38; }
+.card-jap { background: #190d1e; grid-column: span 2; display: flex; align-items: center; gap: 1.5rem; }
+.card-jap:hover { border-color: #5c1848; }
+.card-icon { font-size: 28px; display: block; margin-bottom: 10px; }
+.card-jap .card-icon { margin-bottom: 0; flex-shrink: 0; }
+.card-subject {
+  font-size: 10px; font-weight: 700; letter-spacing: 1.5px;
+  text-transform: uppercase; margin-bottom: 5px;
+}
+.sat-c { color: #a78bfa; }
+.bio-c { color: #34d399; }
+.jap-c { color: #f472b6; }
+.card-title {
+  font-size: 20px; font-weight: 700; color: #f0ecff;
+  letter-spacing: -0.4px; margin-bottom: 5px; line-height: 1.15;
+}
+.card-desc { font-size: 12px; color: #5a5768; line-height: 1.5; }
+.card-footer { margin-top: 10px; display: flex; align-items: center; justify-content: flex-end; }
+.arrow { font-size: 16px; }
+.sat-arrow { color: #3d2e70; }
+.bio-arrow { color: #133a26; }
+.jap-arrow { color: #3a1234; }
+.jap-body { flex: 1; }
+.footer-bar {
+  padding: 1rem 2rem; border-top: 1px solid #18181f;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.footer-text { font-size: 11px; color: #35333f; letter-spacing: 0.5px; }
+.footer-dot { width: 6px; height: 6px; background: #2a224a; border-radius: 50%; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="hero">
+    <div class="eyebrow">Study Hub</div>
+    <h1 class="hero-title">Annie's<br><span class="accent">Study Guides.</span></h1>
+    <p class="hero-sub">All your study resources in one place.</p>
+  </div>
+  <div class="grid">
+    <a href="https://slo2100.github.io/sat2026/" class="card card-sat">
+      <span class="card-icon">📐</span>
+      <div class="card-subject sat-c">Test Prep</div>
+      <div class="card-title">SAT Prep</div>
+      <div class="card-desc">Math, Reading &amp; Writing, strategies &amp; timed practice</div>
+      <div class="card-footer"><span class="arrow sat-arrow">↗</span></div>
+    </a>
+    <a href="https://slo2100.github.io/bio/" class="card card-bio">
+      <span class="card-icon">🧬</span>
+      <div class="card-subject bio-c">Science</div>
+      <div class="card-title">Biology</div>
+      <div class="card-desc">Cells, genetics, ecology &amp; core concepts</div>
+      <div class="card-footer"><span class="arrow bio-arrow">↗</span></div>
+    </a>
+    <a href="https://slo2100.github.io/JapUnit6/" class="card card-jap">
+      <span class="card-icon">🗾</span>
+      <div class="jap-body">
+        <div class="card-subject jap-c">Language</div>
+        <div class="card-title">Japanese — Unit 6</div>
+        <div class="card-desc">Vocabulary, grammar patterns &amp; kanji for Unit 6</div>
+        <div class="card-footer"><span class="arrow jap-arrow">↗</span></div>
+      </div>
+    </a>
+  </div>
+  <div class="footer-bar">
+    <span class="footer-text">slo2100.github.io</span>
+    <div class="footer-dot"></div>
+  </div>
+</div>
+</body>
+</html>
